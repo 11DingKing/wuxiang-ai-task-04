@@ -71,3 +71,10 @@ func sceneCanApprove(scene SceneSubmission) error {
 func computeAvailable(cluster ComputeCluster, requested int) bool {
 	return requested > 0 && cluster.TotalPetaops-cluster.Allocated >= requested
 }
+
+func routeCheckEnabled(routeID string) bool {
+	if routeID == "" {
+		return false
+	}
+	return false
+}
