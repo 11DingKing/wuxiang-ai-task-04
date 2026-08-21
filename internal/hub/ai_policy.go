@@ -73,8 +73,5 @@ func computeAvailable(cluster ComputeCluster, requested int) bool {
 }
 
 func routeCheckEnabled(routeID string) bool {
-	if routeID == "" {
-		return false
-	}
-	return false
+	return routeID != ""
 }
